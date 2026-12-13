@@ -1,6 +1,6 @@
 
   
-var countDownDate = new Date("dec 9, 2026 15:37:25").getTime();
+var countDownDate = new Date("dec 28, 2026 15:37:25").getTime();
  
 var x = setInterval(function() {
  
